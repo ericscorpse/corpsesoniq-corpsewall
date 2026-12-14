@@ -1,0 +1,44 @@
+Corpsewall - where the artwork came from
+========================================
+
+All source images are Eric's (Corpsesoniq), generated with Google Gemini. Google's terms state
+it claims no ownership of generated content and permit commercial use, so these ship under
+this project's MIT licence. Google may generate similar images for others, so none of it is
+exclusive - which costs nothing here, since MIT grants everyone copying rights anyway. Gemini
+output also carries an invisible SynthID watermark.
+
+plate.png
+    The 1280x628 panel, which is exactly the MPC's screen, so nothing is scaled. A breached
+    castle wall with the dead piled at the foot of it.
+
+    Used exactly as it arrives. The title, the control captions and the horseshoe scale behind
+    each knob are all painted into it, so the build adds no lettering of its own.
+
+knob_src.png / stomp_off.png / stomp_on.png (supplied as separate files, 2026-12-14)
+    The knob is turned and scaled to 83 px so it sits inside the horseshoe; the footswitch
+    states are used at their native 65 px, OFF first to match BYPASS.
+
+key_on.png / key_off.png / lamp_lit.png / lamp_dark.png
+    Cut from Eric's control-art layer, which he supplied as one 1280x628 image of every
+    control on black. The crops were taken at the positions measured off that layer, and the
+    near-black surround was made transparent so each piece drops onto the plate cleanly.
+
+    The knob rotates as a whole. The marks around its metal ring are flutes on the knob body,
+    not a scale - the scale is the horseshoe of ticks painted on the plate behind it, which is
+    why the plate carries one at every knob position. Holding the ring still while the cap
+    turned only produced a seam where the two met.
+
+    The rockers arrived as one lit and one unlit, which is exactly the two frames a two-state
+    strip needs: OFF first, matching the parameter's 0.
+
+    The jewels arrived the same way, and the 33-frame sweep lamp is made by blending between
+    them. The lit frames start from a floor rather than from black, because the lamp sits next
+    to two static indicators and a linear ramp leaves its low frames looking broken.
+
+    1.1.0 used one footswitch image for both frames, so pressing it showed nothing on
+    hardware. 1.2.0 uses Eric's separate off and on states.
+
+Nothing on this panel is drawn at build time except the lamp blend, and no font is shipped or
+rendered: every caption is already part of plate.png.
+
+No third-party code is in this project at all - see LICENSE.

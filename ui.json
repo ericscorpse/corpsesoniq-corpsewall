@@ -1,0 +1,17 @@
+{
+  "pages": [
+    {
+      "name": "WALL",
+      "controls": ["Spread", "Drift", "Attack", "Tone"]
+    },
+    {
+      "name": "MIX",
+      "controls": ["Width", "Voices", "Mix", "Output"]
+    },
+    {
+      "name": "DETECT",
+      "controls": ["Sense", "Mono"]
+    }
+  ],
+  "style": { "background": "ff17181b", "accent": "ffb8402c", "text": "ffe6e8ea", "muted": "ff6a6f74" }
+}

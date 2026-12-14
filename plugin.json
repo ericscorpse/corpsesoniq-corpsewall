@@ -1,0 +1,46 @@
+{
+  "name": "Corpsewall",
+  "manufacturer": "Corpsesoniq",
+  "version": "1.2.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Cwal",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "Corpsewall",
+  "knobs": [
+    {
+      "parameter": 2,
+      "label": "Spread"
+    },
+    {
+      "parameter": 3,
+      "label": "Drift"
+    },
+    {
+      "parameter": 1,
+      "label": "Mix"
+    }
+  ],
+  "shiftKnobs": [
+    {
+      "parameter": 4,
+      "label": "Attack"
+    },
+    {
+      "parameter": 5,
+      "label": "Tone"
+    },
+    {
+      "parameter": 8,
+      "label": "Sense"
+    }
+  ],
+  "file32": "VST/corpsewall-arm32.so",
+  "file64": "VST/corpsewall-arm64.so",
+  "description": "Corpsewall: one take, four players. A transient-driven double tracker that re-rolls each voice on every pick attack.",
+  "author": "Corpsesoniq",
+  "url": "",
+  "license": "MIT"
+}
